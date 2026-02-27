@@ -244,9 +244,5 @@ server.addTool({
 });
 
 server.start({
-	transportType: "httpStream",
-	httpStream: {
-		endpoint: "/mcp",
-		port: 3002,
-	},
+	transportType: "stdio",
 });
